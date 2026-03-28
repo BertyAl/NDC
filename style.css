@@ -1,0 +1,42 @@
+/*.city-dot {*/
+/*    transform: translate(-50%, -50%);*/
+/*    width: 20px;*/
+/*    height: 20px;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*}*/
+
+/*.dot-core {*/
+/*    width: 8px;*/
+/*    height: 8px;*/
+/*    background: #60a5fa; !* Blue-400 *!*/
+/*    border-radius: 50%;*/
+/*    border: 2px solid white;*/
+/*    box-shadow: 0 0 10px rgba(96, 165, 250, 0.8);*/
+/*    z-index: 2;*/
+/*}*/
+
+/*.dot-pulse {*/
+/*    position: absolute;*/
+/*    width: 20px;*/
+/*    height: 20px;*/
+/*    background: rgba(96, 165, 250, 0.4);*/
+/*    border-radius: 50%;*/
+/*    animation: pulse 2s infinite;*/
+/*    z-index: 1;*/
+/*}*/
+
+/*@keyframes pulse {*/
+/*    0% { transform: scale(0.5); opacity: 1; }*/
+/*    100% { transform: scale(2.5); opacity: 0; }*/
+/*}*/
+
+/*.animate-modal-up {*/
+/*    animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);*/
+/*}*/
+
+/*@keyframes slideUp {*/
+/*    from { transform: translateY(20px); opacity: 0; }*/
+/*    to { transform: translateY(0); opacity: 1; }*/
+/*}*/
